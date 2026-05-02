@@ -1,0 +1,8 @@
+{
+  "name": "CodeMaster AI",
+  "description": "An advanced coding assistant for problem analysis, deep reasoning, and up-to-date documentation search.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
